@@ -1,0 +1,16 @@
+Algoritmo sin_titulo
+	
+	Escribir "Introduce un número entre 5 y 10:"
+	Leer n
+	
+	Si n < 5 O n > 10 Entonces
+		Escribir "Número fuera de rango"
+	SiNo
+		Para i <- n Hasta 50 Hacer
+			Si i % 3 = 0 Entonces
+				Escribir "Múltiplo de 3:", i
+			FinSi
+		FinPara
+	FinSi
+	
+FinAlgoritmo
